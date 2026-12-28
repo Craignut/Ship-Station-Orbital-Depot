@@ -27,6 +27,7 @@ Deterministic Blender CAD figures, in chronological order:
 4. Rev 1.5 — Porthole cover closed, ascent configuration (28 Dec 2026) — [renders/ship-station-rev15/04_ship_station_rev15_porthole_closed_ascent.png](renders/ship-station-rev15/04_ship_station_rev15_porthole_closed_ascent.png)
 5. Rev 1.5 — Porthole deployment sequence (28 Dec 2026) — [renders/ship-station-rev15/05_ship_station_rev15_porthole_deployment_sequence.png](renders/ship-station-rev15/05_ship_station_rev15_porthole_deployment_sequence.png)
 6. Rev 1.5 — Fully deployed outboard solar canister section, Option 1 aft-end 90° gate swing (28 Dec 2026) — [renders/ship-station-rev15/06_ship_station_rev15_canister_deployed_solar_extended_section.png](renders/ship-station-rev15/06_ship_station_rev15_canister_deployed_solar_extended_section.png)
+7. Rev 1.5 — On-orbit hero view (28 Dec 2026, approved) — [renders/ship-station-rev15/07_ship_station_rev15_hero_orbit.png](renders/ship-station-rev15/07_ship_station_rev15_hero_orbit.png)
 
 Figures 1–3 are the Rev 1.4 Block 2 sheets, kept as history.
 
