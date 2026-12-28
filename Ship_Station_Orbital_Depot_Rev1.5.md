@@ -1509,6 +1509,7 @@ The four 24 Dec 2026 Ship Station active-cooling renders embedded in Rev 1.3 sta
 | 4 | Porthole cover closed, ascent configuration | `renders/ship-station-rev15/04_ship_station_rev15_porthole_closed_ascent.png` |
 | 5 | Porthole deployment sequence | `renders/ship-station-rev15/05_ship_station_rev15_porthole_deployment_sequence.png` |
 | 6 | Fully deployed outboard solar canister section, Option 1 aft-end 90° gate swing | `renders/ship-station-rev15/06_ship_station_rev15_canister_deployed_solar_extended_section.png` |
+| 7 | On-orbit hero view | `renders/ship-station-rev15/07_ship_station_rev15_hero_orbit.png` |
 
 ### 4 — Rev 1.5, 28 Dec 2026: Porthole cover closed, ascent configuration
 
@@ -1527,3 +1528,11 @@ The four 24 Dec 2026 Ship Station active-cooling renders embedded in Rev 1.3 sta
 ![Figure 6 — Ship Station Orbital Depot Rev 1.5, fully deployed outboard solar canister section, Option 1 aft-end 90° gate swing (28 Dec 2026)](renders/ship-station-rev15/06_ship_station_rev15_canister_deployed_solar_extended_section.png)
 
 *Figure 6. Main cutaway and plan of the end-pivoted `90°` gate swing. End pivot on the `X = 0` centreline at `|Y| = 5.000 m`, `0.50 m` stub mast, `Ø35 mm` clevis, twin springs, damper and dual-pawl lock; cradle `X = 0` to `+3.20 m` along `|Y| = 5.000 m`, `140 mm` hull clearance, `+X` windward swing; `−X` leeward docking corridor clear; cover open `120°`, hinged BOTTOM / AFT (`−Z`); outboard `3.1 × 19.4 m` blanket radial `±Y`, `X = +0.05` to `+3.15 m`, cells facing `+Z` (Nose-to-Sun); flat end bulkhead + drum bearing, free tip `X = +3.20 m`, roller `Ø60 mm` at `Z = +325 mm`, no dome; `0.80 m` tail-sled on the two `25 mm` rails; fixed `3.90 m` `Tr48×8` screw, traveling `C63000` nut, zero `Z = 0` pushrod; bore section shows the `15 mm` gap at the `Ø0.820 m` aft flange.*
+
+### 7 — Rev 1.5, 28 Dec 2026: On-orbit hero view
+
+*Added after Figure 6 in chronological order on Craig Hoenderop's approval (28 Dec 2026); hero still rendered 1:32 PM AEDT, after Figures 4–6. `1920 × 1080` px, the still itself carries **CONCEPT — not SpaceX hardware** only, with no personal name on the image.*
+
+![Figure 7 — Ship Station Orbital Depot Rev 1.5, on-orbit hero view (28 Dec 2026)](renders/ship-station-rev15/07_ship_station_rev15_hero_orbit.png)
+
+*Figure 7. On-orbit hero view of the Ship Station — Orbital Depot Rev 1.5: flapless twin-skin orbital depot, `9.0 m × 52.1 m`, solid nose cone, zero flaps and zero tiles. Twin `±Y` `Ø850 mm` portholes and `2` solar wings (`3.1 × 19.4 m`, `56 kW` BOL) deployed from the portholes; white beaded twin-skin barrel (`25.6 m`) over `30`-layer MLI; flush `4.60 m` `360°` radiator band (`130.1 m²`); external downcomers (downrunners); internal `3 + 2 × 1 kW` compressors (no external ORU pods); docking connection points and quick disconnect (QD); flapless aft skirt. Added mass `7.40 t` nominal (`7.91 t` conservative); heat leak `2.30 kW`; power `56 kW` BOL (`2` wings); radiator `130.1 m²`. **CONCEPT — not SpaceX hardware**.*
